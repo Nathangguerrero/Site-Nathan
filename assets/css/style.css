@@ -407,7 +407,7 @@ nav:hover {
   display: block;
   transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 }
-.about-photo:hover img,
+.about-photo:hover .photo-base,
 .about-photo:hover #goo-canvas {
   transform: scale(1.05);
 }
@@ -431,6 +431,29 @@ nav:hover {
   pointer-events: none;
 }
 @keyframes orb-spin { to { transform: rotate(360deg); } }
+.about-photo .about-signature {
+  position: absolute;
+  left: 11%;
+  bottom: -7%;
+  z-index: 4;
+  width: 78%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  opacity: 0.94;
+  filter: brightness(0) invert(1) drop-shadow(0 5px 14px rgba(255, 77, 0, 0.38));
+  mix-blend-mode: screen;
+  transform: rotate(-7deg) translateZ(0);
+  transform-origin: 50% 50%;
+  transition: transform 0.7s var(--ease), filter 0.7s ease, opacity 0.7s ease;
+  pointer-events: none;
+  user-select: none;
+}
+.about-photo:hover .about-signature {
+  opacity: 1;
+  filter: brightness(0) invert(1) drop-shadow(0 8px 20px rgba(255, 77, 0, 0.58));
+  transform: rotate(-3deg) translate3d(2%, -3%, 0) scale(1.04);
+}
 .about-label {
   font-size: 0.7rem;
   letter-spacing: 0.2em;
@@ -1522,7 +1545,7 @@ nav.nav-visible {
   #goo-canvas,
   .photo-orbit-svg { display: none !important; }
   .about-photo { overflow: hidden; }
-  .about-photo:hover img,
+  .about-photo:hover .photo-base,
   .about-photo:hover #goo-canvas { transform: none !important; }
   .photo-base {
     position: relative !important;
@@ -1623,6 +1646,15 @@ nav.nav-visible {
     max-width: 100%;
   }
   .about-photo { aspect-ratio: 4/5; max-height: 420px; align-self: auto; }
+  .about-photo .about-signature {
+    left: 13%;
+    bottom: -13%;
+    width: 74%;
+    transform: rotate(-6deg) translateZ(0);
+  }
+  .about-photo:hover .about-signature {
+    transform: rotate(-6deg) translateZ(0);
+  }
   .about-symbols-left { display: none; }
   .about-right { padding-top: 0; }
   .about-title { font-size: clamp(2.2rem, 9vw, 3rem); margin-bottom: 32px; }
@@ -2143,7 +2175,7 @@ nav.nav-visible {
   .project-item:hover,
   .service-card:hover,
   .step:hover,
-  .about-photo:hover img,
+  .about-photo:hover .photo-base,
   .about-photo:hover #goo-canvas,
   .btn-nav-contact:hover,
   .btn-primary:hover,

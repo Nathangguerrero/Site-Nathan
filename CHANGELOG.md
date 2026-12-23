@@ -6,6 +6,13 @@ e [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [2.0.1] — 2026-12-23
+
+- Política de privacidade reescrita: inclui os dados do formulário, o reCAPTCHA e os serviços que recebem os dados.
+- Botão na política para rever a escolha de cookies.
+
+---
+
 ## [2.0.0] — 2026-12-23
 
 ### Site refeito do zero

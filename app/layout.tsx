@@ -6,6 +6,7 @@ import { Cortina } from "@/components/Cortina";
 import { Navegacao } from "@/components/Navegacao";
 import { Rolagem } from "@/components/Rolagem";
 import "./globals.css";
+import { Topo } from "@/components/Topo";
 
 const texto = Inter_Tight({ subsets: ["latin"], variable: "--fonte-texto" });
 const mono = Geist_Mono({ subsets: ["latin"], variable: "--fonte-mono" });
@@ -13,7 +14,7 @@ const mono = Geist_Mono({ subsets: ["latin"], variable: "--fonte-mono" });
 const fonteStalo = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--fonte-stalo", preload: false });
 
 const titulo = "Nathan Guerrero · Diretor de Criação, IA com Direção";
-const descricao = "Diretor de criação e fundador da Stalo. Estratégia, audiovisual, motion e IA com direção criativa, do conceito à entrega. Criador do Stalo Studio e do Prontfólio.";
+const descricao = "Diretor de criação e fundador da Stalo. Estratégia, audiovisual, motion e IA com direção criativa, do conceito à entrega. Criador do Stalo Studio, do Prontfólio e do Banco de Direções.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://nathangguerrero.com.br"),
@@ -51,6 +52,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <main id="conteudo" className="relative z-10">
           {children}
         </main>
+        <Topo />
         <Base />
         <Cookies />
         <Cortina />

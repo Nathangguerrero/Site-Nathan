@@ -1,6 +1,6 @@
 "use client";
 
-import { prontfolio, stalo, studio } from "@/lib/contatos";
+import { banco, prontfolio, studio } from "@/lib/contatos";
 import { useRef, useState } from "react";
 import { foco, macio, mistura, usePalco, vai } from "@/lib/palco";
 import { projetos } from "@/lib/projetos";
@@ -16,16 +16,13 @@ const servicos: { nome: string; texto: string; ver: (string | { nome: string; ur
     ver: [
       { nome: "Stalo Studio", url: studio },
       { nome: "Prontfólio", url: prontfolio },
+      { nome: "Banco de Direções", url: banco },
     ],
   },
   {
     nome: "Tecnologia",
     texto: "Sites, plataformas e ferramentas próprias, do desenho da tela até o ar. Bonito de ver e fácil de usar.",
-    ver: [
-      { nome: "Site da Stalo", url: stalo },
-      { nome: "Plataforma Stalo Studio", url: studio },
-      { nome: "Plataforma Prontfólio", url: prontfolio },
-    ],
+    ver: ["site-stalo", "stalo-studio", "prontfolio"],
   },
   { nome: "Estratégia", texto: "Posicionamento, percepção e direção definidos para construir marcas com clareza, consistência e valor.", ver: ["stalo", "wave-agency", "crecei"] },
   { nome: "Direção Criativa", texto: "Conceito, narrativa e direção visual para campanhas, identidades e experiências com impacto real.", ver: ["hybrid-media", "acampa-lkc", "charlotte"] },
@@ -89,6 +86,7 @@ export function Servicos() {
         <div className="absolute inset-0 grid place-content-center">
           <div className="relative flex items-center">
             <p data-palavra aria-hidden className="titulo absolute right-full mr-[1.6vw] text-[clamp(1.9rem,4.4vw,5rem)] whitespace-nowrap">
+              <Aspas className="right-[calc(100%-0.15em)] bottom-[calc(100%+0.12em)] lg:right-[calc(100%+0.12em)] lg:bottom-[calc(100%+0.3em)]" />
               O que
             </p>
             <div data-caixa className="relative shrink-0 overflow-hidden bg-preto">
@@ -105,6 +103,7 @@ export function Servicos() {
             </div>
             <p data-palavra aria-hidden className="titulo absolute left-full ml-[1.6vw] text-[clamp(1.9rem,4.4vw,5rem)] whitespace-nowrap">
               faço
+              <Aspas className="top-[calc(100%+0.18em)] left-[calc(100%-0.15em)] rotate-180 lg:top-[calc(100%+0.36em)] lg:left-[calc(100%+0.12em)]" />
             </p>
           </div>
         </div>
@@ -186,5 +185,16 @@ export function Servicos() {
         </div>
       </div>
     </section>
+  );
+}
+
+/** Aspas de abrir, medidas pelo tamanho do título. Giradas, viram as de fechar. */
+function Aspas({ className }: { className: string }) {
+  const marca = "M44 0C17 6 0 25 0 49c0 14 9 23 21 23s21-9 21-20-8-19-19-19c-2 0-4 0-5 1C21 22 31 13 47 9Z";
+  return (
+    <svg viewBox="0 0 102 72" fill="currentColor" className={`absolute w-[1.75em] text-laranja ${className}`}>
+      <path d={marca} />
+      <path d={marca} transform="translate(55)" />
+    </svg>
   );
 }

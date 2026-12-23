@@ -11,7 +11,8 @@ Tudo em `lib/projetos.ts`. A ordem do array é a ordem da espiral em Trabalhos.
      -c:v libx264 -crf 25 -pix_fmt yuv420p -movflags +faststart public/media/capas/<slug>.mp4
    ```
    A capa parada é `public/media/capas/<slug>.webp` e é obrigatória.
-3. Adicione o item.
+   Projeto com `loop` também passa atrás do retrato na abertura e precisa de `public/media/orbita/<slug>.mp4` e `.webp`, em 560×316.
+3. Adicione o item. Se o projeto é um site, preencha `site` para aparecer o botão "Visitar o site".
 
 ## Ajustes comuns
 

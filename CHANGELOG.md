@@ -6,6 +6,17 @@ e [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [2.1.0] — 2026-12-23
+
+- Tela do Banco de Direções em "O que criei", com link também em Sobre mim e em Serviços.
+- Projeto Stalo ganhou texto; Acampa 2033 ganhou o ano (2023).
+- Quatro projetos novos em Trabalhos: Site da Stalo, Stalo Studio, Prontfólio e Banco de Direções, com botão para visitar o site.
+- Símbolo de cada rede e marca ao lado dos links.
+- Aspas em laranja em volta de "O que faço".
+- Desfoque leve atrás do menu, depois da abertura.
+
+---
+
 ## [2.0.1] — 2026-12-23
 
 - Política de privacidade reescrita: inclui os dados do formulário, o reCAPTCHA e os serviços que recebem os dados.

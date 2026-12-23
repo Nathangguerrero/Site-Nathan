@@ -169,6 +169,23 @@
   mask-image: linear-gradient(to top, #000 5%, transparent 50%);
 }
 
+/* Desfoque leve atrás do menu. */
+.topo {
+  height: 5.5rem;
+}
+.topo span {
+  position: absolute;
+  inset: 0;
+}
+.topo span:nth-child(1) {
+  backdrop-filter: blur(1.5px);
+  mask-image: linear-gradient(to bottom, #000 50%, transparent);
+}
+.topo span:nth-child(2) {
+  backdrop-filter: blur(5px);
+  mask-image: linear-gradient(to bottom, #000 15%, transparent 75%);
+}
+
 .sem-barra {
   scrollbar-width: none;
 }

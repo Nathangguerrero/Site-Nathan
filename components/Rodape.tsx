@@ -2,6 +2,7 @@ import { redes } from "@/lib/contatos";
 import { Assinado } from "./Assinado";
 import { Elo } from "./projeto/Elo";
 import { Seta } from "./Seta";
+import { Simbolo } from "./Simbolo";
 
 export function Rodape({ children }: { children?: React.ReactNode }) {
   return (
@@ -15,12 +16,14 @@ export function Rodape({ children }: { children?: React.ReactNode }) {
           {redes.map((r) => (
             <li key={r.nome}>
               <a href={r.url} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-laranja">
+                <Simbolo nome={r.nome} className="mr-1.5 size-[1.05em]" />
                 {r.nome} <Seta className="ml-0.5 opacity-60" />
               </a>
             </li>
           ))}
           <li>
             <a href="mailto:nathangguerrero@gmail.com" className="transition-colors hover:text-laranja">
+              <Simbolo nome="E-mail" className="mr-1.5 size-[1.05em]" />
               nathangguerrero@gmail.com
             </a>
           </li>

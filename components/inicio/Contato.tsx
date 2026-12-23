@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { whatsapp } from "@/lib/contatos";
+import { Simbolo } from "../Simbolo";
 
 const ENDPOINT = "https://resend-proxy.nathangguerrero.workers.dev";
 const CHAVE_RECAPTCHA = "6LdYiBstAAAAAAtKS76XyWJne4XI8y2uLveCDTcN";
@@ -166,6 +167,7 @@ export function Contato() {
                 {estado === "enviando" ? "Enviando..." : "Enviar"}
               </button>
               <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/35 px-6 py-3.5 text-lg font-medium transition-colors hover:border-white">
+                <Simbolo nome="WhatsApp" className="mr-2 size-[1.05em]" />
                 Chamar no WhatsApp
               </a>
             </div>

@@ -8,6 +8,8 @@ export type Projeto = {
   cor: string;
   capa: string;
   loop?: string;
+  /** Endereço no ar, quando o projeto é um site. */
+  site?: string;
   video?: { src: string; poster: string; vertical: boolean };
   secoes: { titulo: string; texto: string[] }[];
   galeria: string[];
@@ -38,6 +40,48 @@ export const projetos: Projeto[] = [
       },
     ],
     galeria: [],
+  },
+  {
+    slug: "site-stalo",
+    titulo: "Site da Stalo",
+    cliente: "Stalo Agência",
+    ano: "2026",
+    areas: ["Site", "Design", "Motion"],
+    cor: "#a13dff",
+    capa: "/media/capas/site-stalo.webp",
+    loop: "/media/capas/site-stalo.mp4",
+    site: "https://staloagc.com.br",
+    secoes: [
+      {
+        titulo: "A ideia nasce na sua frente.",
+        texto: [
+          "O site é a primeira conversa da Stalo com quem pensa em contratar a agência. Eu não queria só dizer que ela une design e tecnologia. Queria mostrar.",
+          "Por isso a abertura é uma mesa de trabalho. A estrela da marca virou vidro e gira no centro, com o painel de design de um lado e o código do outro.",
+        ],
+      },
+      {
+        titulo: "Primeiro o problema. Depois o serviço.",
+        texto: [
+          "Antes de listar o que a Stalo faz, o site fala do que incomoda quem chegou: a marca que não gera atenção, engajamento ou vendas. A resposta vem em letra gigante: é a estratégia.",
+          "Só então entram os serviços, os trabalhos e as marcas que já confiaram. Os botões falam como o cliente. Em vez de “solicitar orçamento”, “quero fazer minha marca crescer”.",
+        ],
+      },
+      {
+        titulo: "Um site que muda com o calendário.",
+        texto: [
+          "O fundo claro, em lilás e pêssego, deixa o degradê da marca para o que importa. No convite final, tudo escurece e a estrela volta grande.",
+          "No fim do ano, a estrela ganha gorro e cai neve na página. Passada a data, o site volta ao normal sozinho.",
+        ],
+      },
+    ],
+    galeria: [
+      "/media/projetos/site-stalo/estrategia.webp",
+      "/media/projetos/site-stalo/servicos.webp",
+      "/media/projetos/site-stalo/trabalhos.webp",
+      "/media/projetos/site-stalo/celular.webp",
+      "/media/projetos/site-stalo/produtos.webp",
+      "/media/projetos/site-stalo/convite.webp",
+    ],
   },
   {
     slug: "matriculas-crecei",
@@ -88,6 +132,49 @@ export const projetos: Projeto[] = [
       },
     ],
     galeria: [],
+  },
+  {
+    slug: "prontfolio",
+    titulo: "Prontfólio",
+    cliente: "Stalo Agência",
+    ano: "2026",
+    areas: ["Produto", "Site", "Identidade Visual"],
+    cor: "#c3e600",
+    capa: "/media/capas/prontfolio.webp",
+    loop: "/media/capas/prontfolio.mp4",
+    site: "https://prontfolio.staloagc.com.br",
+    secoes: [
+      {
+        titulo: "As artes existem. O portfólio, não.",
+        texto: [
+          "Todo designer e social media conhece a cena: alguém pede o portfólio e a resposta é “te mando amanhã”. As artes estão prontas. O que trava é escolher, organizar e escrever.",
+          "O Prontfólio resolve essa parte. A pessoa joga as artes numa pasta, responde seis perguntas e sai com um site e um PDF. São quatro modelos, com o design já dirigido. Criei o produto, a marca e o site.",
+        ],
+      },
+      {
+        titulo: "A abertura já é a explicação.",
+        texto: [
+          "A página começa bagunçada, com artes tortas e arquivos chamados “post_FINAL_agora_vai.png”. Conforme a pessoa rola, cada peça voa para o lugar e vira um portfólio. O produto fica claro sem precisar de texto.",
+          "O logo segue a mesma lógica: cada letra tem uma fonte, e juntas formam uma palavra só.",
+        ],
+      },
+      {
+        titulo: "O site inteiro é uma pasta.",
+        texto: [
+          "Cada seção é uma folha com aba, que empilha sobre a anterior. Fita adesiva, recorte e adesivo dão o clima de colagem, e a Pastinha, a personagem, acompanha a visita.",
+          "Dá pra testar ali mesmo: a pessoa responde três perguntas e vê a capa mudar. As artes dos exemplos são de marcas fictícias, desenhadas para o projeto.",
+        ],
+      },
+    ],
+    galeria: [
+      "/media/projetos/prontfolio/pronto.webp",
+      "/media/projetos/prontfolio/desculpas.webp",
+      "/media/projetos/prontfolio/perguntas.webp",
+      "/media/projetos/prontfolio/modelos.webp",
+      "/media/projetos/prontfolio/pdf.webp",
+      "/media/projetos/prontfolio/pasta.webp",
+      "/media/projetos/prontfolio/celular.webp",
+    ],
   },
   {
     slug: "lkc-con-anuncio",
@@ -146,6 +233,48 @@ export const projetos: Projeto[] = [
       },
     ],
     galeria: ["/media/projetos/hybrid-media/51-photo-1.webp", "/media/projetos/hybrid-media/61-photo-2.webp", "/media/projetos/hybrid-media/71-photo-3.webp"],
+  },
+  {
+    slug: "stalo-studio",
+    titulo: "Stalo Studio",
+    cliente: "Stalo Agência",
+    ano: "2026",
+    areas: ["Produto", "Site", "Motion"],
+    cor: "#d21cc0",
+    capa: "/media/capas/stalo-studio.webp",
+    loop: "/media/capas/stalo-studio.mp4",
+    site: "https://studio.staloagc.com.br",
+    secoes: [
+      {
+        titulo: "Da ideia ao vídeo pronto.",
+        texto: [
+          "O Stalo Studio é um estúdio de vídeo que funciona dentro do Claude Code ou do Codex. A pessoa conta a ideia em português, vê uma prévia, pede ajustes e recebe o vídeo com a própria marca.",
+          "Criei o produto e o site. O desafio era falar com dois públicos: quem nunca editou um vídeo e quem já trabalha com motion e quer dirigir cada curva.",
+        ],
+      },
+      {
+        titulo: "Mostrar direção em vez de explicar.",
+        texto: [
+          "“Direção” é uma palavra abstrata, então ela virou brinquedo. Em “Dirija você”, a pessoa escolhe ritmo, destaque e curva, e a cena muda na hora. Dá pra entender sem conhecer nenhum termo técnico.",
+          "Logo antes, a mesma ideia aparece escrita de dois jeitos: o pedido comum e o pedido dirigido. A diferença fica clara antes de qualquer argumento de venda.",
+        ],
+      },
+      {
+        titulo: "A palavra final é sua.",
+        texto: [
+          "Todo vídeo chega aberto num editor próprio, pra trocar texto, cortar, mexer no som e exportar de novo. A IA faz a primeira versão, e a pessoa decide o resto.",
+          "O visual é um palco escuro, em que a cor funciona como luz. A estrela de vidro conduz a página, e os filmes feitos no estúdio são o destaque.",
+        ],
+      },
+    ],
+    galeria: [
+      "/media/projetos/stalo-studio/editor.webp",
+      "/media/projetos/stalo-studio/formatos.webp",
+      "/media/projetos/stalo-studio/dirija-voce.webp",
+      "/media/projetos/stalo-studio/celular.webp",
+      "/media/projetos/stalo-studio/exemplos.webp",
+      "/media/projetos/stalo-studio/convite.webp",
+    ],
   },
   {
     slug: "asafe-quirino",
@@ -219,10 +348,53 @@ export const projetos: Projeto[] = [
     ],
   },
   {
+    slug: "banco-de-direcoes",
+    titulo: "Banco de Direções",
+    cliente: "Projeto próprio",
+    ano: "2026",
+    areas: ["Produto", "Site", "Ilustração"],
+    cor: "#ff4d00",
+    capa: "/media/capas/banco-de-direcoes.webp",
+    loop: "/media/capas/banco-de-direcoes.mp4",
+    site: "https://banco-de-direcoes.vercel.app",
+    secoes: [
+      {
+        titulo: "IA sem direção é ruído.",
+        texto: [
+          "Lista de prompt tem em todo lugar. O que falta é entender por que um pedido funciona e o outro não. O Banco de Direções é um site gratuito que junta as duas coisas.",
+          "Cada direção traz o prompt, o resultado e a explicação. Quando dá, mostra também o mesmo pedido sem direção, lado a lado. É aí que a pessoa aprende.",
+        ],
+      },
+      {
+        titulo: "Uma linha que se desembola.",
+        texto: [
+          "A frase virou desenho. Na abertura, um novelo de rabiscos se desfaz e forma um olho: primeiro o ruído, depois a direção.",
+          "Daí saiu a identidade inteira. Cada direção tem um pôster feito com uma linha só sobre um recorte de papel, em laranja, preto e areia. Os desenhos são feitos em código, por isso conseguem se mover e virar outros.",
+        ],
+      },
+      {
+        titulo: "Achar, copiar e usar.",
+        texto: [
+          "Quem chega com pressa copia o prompt direto do pôster. Quem quer adaptar preenche os campos, e o texto muda na hora. O que ficou vazio continua marcado.",
+          "A escolha é pela tarefa, como cobrar um pagamento ou fazer a foto de um produto, porque ninguém acorda pensando em qual ferramenta usar. E tem tema escuro.",
+        ],
+      },
+    ],
+    galeria: [
+      "/media/projetos/banco-de-direcoes/posteres.webp",
+      "/media/projetos/banco-de-direcoes/prompt.webp",
+      "/media/projetos/banco-de-direcoes/tema-escuro.webp",
+      "/media/projetos/banco-de-direcoes/comparacao.webp",
+      "/media/projetos/banco-de-direcoes/direcao.webp",
+      "/media/projetos/banco-de-direcoes/manifesto.webp",
+      "/media/projetos/banco-de-direcoes/celular.webp",
+    ],
+  },
+  {
     slug: "acampa-lkc",
     titulo: "Acampa 2033",
     cliente: "LKC",
-    ano: "",
+    ano: "2023",
     areas: ["Audiovisual", "Motion"],
     cor: "#ff8a1f",
     capa: "/media/capas/acampa-lkc.webp",
@@ -261,7 +433,29 @@ export const projetos: Projeto[] = [
     areas: ["Identidade Visual", "Estratégia"],
     cor: "#ffb800",
     capa: "/media/capas/stalo.webp",
-    secoes: [],
+    secoes: [
+      {
+        titulo: "Grandes ideias nascem em um estalo.",
+        texto: [
+          "A Stalo é a minha agência de comunicação criativa. A marca parte do próprio nome: o estalo, aquele segundo em que a ideia aparece e tudo começa a andar.",
+          "Assino a estratégia, a direção e o design. O desafio era mostrar os dois lados da agência na mesma marca: a faísca criativa e a precisão técnica de quem tira a ideia do papel.",
+        ],
+      },
+      {
+        titulo: "Torta de propósito.",
+        texto: [
+          "O símbolo é uma estrela irregular e inclinada. Reta e simétrica, ela seria só mais uma estrela. Torta, parece que acabou de se mexer. Cada ponta representa uma parte do trabalho: insight, estratégia, tecnologia, movimento e conexão humana.",
+          "No logotipo, o “S” foge do desenho das outras letras e faz o olho parar. O degradê vai do roxo ao laranja, da ideia à execução.",
+        ],
+      },
+      {
+        titulo: "Uma marca que também sabe falar.",
+        texto: [
+          "A Plus Jakarta Sans cuida da clareza. A DM Serif Display entra só no destaque, como na palavra “estalo”. Nas peças, a estrela cresce até sair do quadro, e linhas curvas conduzem o olhar.",
+          "A voz segue a mesma ideia. No lugar de “oferecemos soluções gráficas de qualidade”, a Stalo diz “a sua marca precisa de um estalo”. Tudo isso virou um brandbook, que orienta do cartão ao outdoor, do post ao site.",
+        ],
+      },
+    ],
     galeria: [
       "/media/projetos/stalo/logotipo.webp",
       "/media/projetos/stalo/estetica-da-disrupcao.webp",

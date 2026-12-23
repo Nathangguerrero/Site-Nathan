@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect } from "react";
-import { prontfolio, redesPrincipais, stalo, studio } from "@/lib/contatos";
+import { banco, prontfolio, redesPrincipais, stalo, studio } from "@/lib/contatos";
 import { foco, macio, mistura, usePalco, vai } from "@/lib/palco";
 import { Seta } from "../Seta";
+import { Simbolo } from "../Simbolo";
 import { Frase, moverFrase } from "./Frase";
 import { ALTURA, Ancoras, Espiral, FRASE } from "./Espiral";
 
-const elos = [{ nome: "Stalo", url: stalo }, { nome: "Stalo Studio", url: studio }, { nome: "Prontfólio", url: prontfolio }, ...redesPrincipais];
+const elos = [{ nome: "Stalo", url: stalo }, { nome: "Stalo Studio", url: studio }, { nome: "Prontfólio", url: prontfolio }, { nome: "Banco de Direções", url: banco }, ...redesPrincipais];
 
 /** Onde a tela racha ao meio, em fração da largura. */
 const CORTE = 0.55;
@@ -93,7 +94,7 @@ function Lado({ lado }: { lado: "esq" | "dir" }) {
         </h2>
         <div data-texto className="mt-5 space-y-3 leading-snug text-pretty curto:mt-3 curto:space-y-2 curto:text-[0.88rem] lg:mt-7 lg:space-y-4 lg:text-[1.15rem] lg:leading-normal">
           <p>Sou o Nathan, diretor de criação e fundador da Stalo. Estratégia, audiovisual, motion, tecnologia e IA na mesma cabeça: cuido do processo inteiro, do conceito à entrega.</p>
-          <p>Também ensino IA pra criar sem complicar, e criei dois produtos pra isso: o Stalo Studio e o Prontfólio.</p>
+          <p>Também ensino IA pra criar sem complicar. Pra isso criei o Stalo Studio, o Prontfólio e o Banco de Direções, que é de graça.</p>
         </div>
         <dl data-texto className="mt-5 flex gap-10 curto:mt-4 lg:mt-8 lg:gap-14">
           {[
@@ -119,7 +120,7 @@ function Lado({ lado }: { lado: "esq" | "dir" }) {
                 rel="noopener noreferrer"
                 className="block rounded-full bg-white/12 px-3.5 py-2 text-[0.92rem] transition-colors curto:px-3 curto:py-1.5 curto:text-[0.85rem] hover:bg-laranja hover:text-preto"
               >
-                {r.nome} <Seta className="opacity-70" />
+                <Simbolo nome={r.nome} className="mr-1 size-[1.05em]" /> {r.nome} <Seta className="opacity-70" />
               </a>
             </li>
           ))}

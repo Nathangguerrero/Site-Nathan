@@ -7,6 +7,7 @@ import { prontfolio, redesPrincipais, stalo, studio } from "@/lib/contatos";
 import { usePalco, vai } from "@/lib/palco";
 import { rolarPara } from "@/lib/rolagem";
 import { Seta } from "../Seta";
+import { Simbolo } from "../Simbolo";
 import { moverOrbita, Orbita } from "./Orbita";
 
 const casas = [
@@ -81,7 +82,7 @@ export function Inicio() {
             {redesPrincipais.map((r) => (
               <li key={r.nome}>
                 <a href={r.url} target="_blank" rel="noopener noreferrer" className="hover:text-laranja">
-                  {r.nome} <Seta />
+                  <Simbolo nome={r.nome} className="-mr-0.5 size-[1.1em]" /> {r.nome} <Seta />
                 </a>
               </li>
             ))}

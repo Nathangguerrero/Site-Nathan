@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { type Projeto as Dados, projetos } from "@/lib/projetos";
+import { Seta } from "../Seta";
 import { Elo } from "./Elo";
 import { Filme } from "./Filme";
 
@@ -12,21 +13,28 @@ export function Projeto({ p, popup = false }: { p: Dados; popup?: boolean }) {
     <article className={`@container bg-claro ${popup ? "" : "rounded-b-[2.5rem]"}`}>
       <header className={`margem ${popup ? "pt-20" : "pt-28 lg:pt-32"}`}>
         <Titulo className="titulo foca text-[clamp(3.1rem,9.4cqw,10.5rem)] text-balance">{p.titulo}</Titulo>
-        <dl className="nota mt-7 flex flex-wrap gap-x-12 gap-y-3 border-t border-preto/15 pt-4">
-          {[
-            ["Cliente", p.cliente],
-            ["Áreas", p.areas.join(", ")],
-            ["Ano", p.ano],
-          ].map(
-            ([nome, valor]) =>
-              valor && (
-                <div key={nome} className="flex gap-3">
-                  <dt className="text-preto/60">{nome}</dt>
-                  <dd>{valor}</dd>
-                </div>
-              ),
+        <div className="mt-7 flex flex-wrap items-center justify-between gap-x-12 gap-y-5 border-t border-preto/15 pt-4">
+          <dl className="nota flex flex-wrap gap-x-12 gap-y-3">
+            {[
+              ["Cliente", p.cliente],
+              ["Áreas", p.areas.join(", ")],
+              ["Ano", p.ano],
+            ].map(
+              ([nome, valor]) =>
+                valor && (
+                  <div key={nome} className="flex gap-3">
+                    <dt className="text-preto/60">{nome}</dt>
+                    <dd>{valor}</dd>
+                  </div>
+                ),
+            )}
+          </dl>
+          {p.site && (
+            <a href={p.site} target="_blank" rel="noopener noreferrer" className="rounded-full bg-preto px-6 py-3 font-medium text-white transition-colors hover:bg-laranja hover:text-preto">
+              Visitar o site <Seta />
+            </a>
           )}
-        </dl>
+        </div>
         <div className="mt-8 aspect-video max-h-[86svh] w-full overflow-hidden rounded-2xl bg-preto">
           {p.loop ? (
             <video src={p.loop} poster={p.capa} autoPlay muted loop playsInline aria-hidden className="h-full w-full object-cover" />

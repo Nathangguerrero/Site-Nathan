@@ -135,7 +135,8 @@ export function Espiral() {
         </ul>
       </div>
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-[42svh] bg-linear-to-t from-preto/85 to-transparent" />
-      <h2 data-etiqueta className="nota absolute top-5 left-[calc(clamp(1.25rem,4.2vw,4.5rem)+4.8rem)] flex h-11 items-center max-lg:hidden">
+      {/* Abaixo da faixa do `Topo`, para não borrar. */}
+      <h2 data-etiqueta className="nota absolute top-[5.75rem] left-[clamp(1.25rem,4.2vw,4.5rem)] max-lg:hidden">
         Trabalhos
       </h2>
       <div data-legenda className="margem pointer-events-none absolute inset-x-0 bottom-(--pe) flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between lg:gap-10">

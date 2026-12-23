@@ -1,7 +1,7 @@
 "use client";
 
 import { Stalo } from "@/components/inicio/Stalo";
-import { prontfolio, studio } from "@/lib/contatos";
+import { banco, prontfolio, studio } from "@/lib/contatos";
 import { usePalco, vai } from "@/lib/palco";
 
 /** Peça solta em volta do logo: x, y e largura em % da tela (computador e celular), giro e profundidade. */
@@ -24,8 +24,18 @@ const artes: Peca[] = [
   { nome: "coado", pc: [67, 78, 11], cel: [56, 86, 26], giro: 9, fundo: 0.65 },
   { nome: "dente", pc: [82, 57, 13], cel: [77, 73, 33], giro: -7, fundo: 0.35 },
 ];
+const posteres: Peca[] = [
+  { nome: "balao", pc: [3, 11, 13], cel: [-7, 10, 33], giro: -7, fundo: 0.3 },
+  { nome: "perfume", pc: [20, 4, 9.5], cel: [31, 7, 24], giro: 6, fundo: 0.6 },
+  { nome: "lampada", pc: [69.5, 4, 10], cel: [58, 11, 25], giro: -6, fundo: 0.5 },
+  { nome: "rosto", pc: [83, 12, 13], cel: [82, 8, 32], giro: 7, fundo: 0.25 },
+  { nome: "lapis", pc: [5, 58, 12], cel: [-7, 76, 32], giro: 6, fundo: 0.5 },
+  { nome: "xicara", pc: [21, 76, 10.5], cel: [28, 85, 26], giro: -7, fundo: 0.7 },
+  { nome: "retrato", pc: [67.5, 77, 10.5], cel: [57, 86, 25], giro: 8, fundo: 0.65 },
+  { nome: "mao", pc: [82, 56, 13], cel: [78, 74, 32], giro: -6, fundo: 0.35 },
+];
 
-/** A agência e os dois produtos do Nathan, cada um numa tela com a cara da própria marca. Cada tela cobre a anterior. */
+/** A agência e os três produtos do Nathan, cada um numa tela com a cara da própria marca. Cada tela cobre a anterior. */
 export function Produtos() {
   const ref = usePalco<HTMLElement>((u, el) => {
     const h = window.innerHeight;
@@ -76,6 +86,22 @@ export function Produtos() {
           <Solta key={a.nome} {...a} className="bg-white p-[0.55vw] shadow-[0_10px_30px_rgb(27_7_36/.18)] max-lg:p-1">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={`/media/produtos/${a.nome}.webp`} alt="" loading="lazy" className="block w-full rounded-[3px]" />
+          </Solta>
+        ))}
+      </Tela>
+      <Tela
+        className="bg-[#f0ece6] text-black"
+        logo="/media/produtos/logo-banco.webp"
+        larguraLogo="w-[min(80vw,46rem)] lg:w-[44vw]"
+        nome="Banco de Direções"
+        texto="Prompts prontos pra copiar, com a explicação de por que funcionam. Tudo de graça."
+        url={banco}
+        botao="bg-black text-[#f0ece6] hover:bg-[#ff4d00] hover:text-black"
+      >
+        {posteres.map((p) => (
+          <Solta key={p.nome} {...p} className="overflow-hidden rounded-xl">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={`/media/produtos/banco-${p.nome}.webp`} alt="" loading="lazy" className="block w-full" />
           </Solta>
         ))}
       </Tela>

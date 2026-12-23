@@ -2,7 +2,7 @@
 
 ## Editar ou adicionar um projeto
 
-Tudo em `lib/projetos.ts`. A ordem do array é a ordem da espiral em Trabalhos.
+Tudo em `lib/projetos.ts`. A ordem do array é a ordem da espiral em Trabalhos: motions, sites e designs.
 
 1. Coloque a mídia em `public/media/projetos/<slug>/`.
 2. Gere a capa (1600×900, mínimo 1280×720) e, se houver vídeo, um loop curto:

@@ -16,6 +16,7 @@ export type Projeto = {
 };
 
 export const projetos: Projeto[] = [
+  // Motions
   {
     slug: "riberalves",
     titulo: "Moqueca de Bacalhau",
@@ -40,48 +41,6 @@ export const projetos: Projeto[] = [
       },
     ],
     galeria: [],
-  },
-  {
-    slug: "site-stalo",
-    titulo: "Site da Stalo",
-    cliente: "Stalo Agência",
-    ano: "2026",
-    areas: ["Site", "Design", "Motion"],
-    cor: "#a13dff",
-    capa: "/media/capas/site-stalo.webp",
-    loop: "/media/capas/site-stalo.mp4",
-    site: "https://staloagc.com.br",
-    secoes: [
-      {
-        titulo: "A ideia nasce na sua frente.",
-        texto: [
-          "O site é a primeira conversa da Stalo com quem pensa em contratar a agência. Eu não queria só dizer que ela une design e tecnologia. Queria mostrar.",
-          "Por isso a abertura é uma mesa de trabalho. A estrela da marca virou vidro e gira no centro, com o painel de design de um lado e o código do outro.",
-        ],
-      },
-      {
-        titulo: "Primeiro o problema. Depois o serviço.",
-        texto: [
-          "Antes de listar o que a Stalo faz, o site fala do que incomoda quem chegou: a marca que não gera atenção, engajamento ou vendas. A resposta vem em letra gigante: é a estratégia.",
-          "Só então entram os serviços, os trabalhos e as marcas que já confiaram. Os botões falam como o cliente. Em vez de “solicitar orçamento”, “quero fazer minha marca crescer”.",
-        ],
-      },
-      {
-        titulo: "Um site que muda com o calendário.",
-        texto: [
-          "O fundo claro, em lilás e pêssego, deixa o degradê da marca para o que importa. No convite final, tudo escurece e a estrela volta grande.",
-          "No fim do ano, a estrela ganha gorro e cai neve na página. Passada a data, o site volta ao normal sozinho.",
-        ],
-      },
-    ],
-    galeria: [
-      "/media/projetos/site-stalo/estrategia.webp",
-      "/media/projetos/site-stalo/servicos.webp",
-      "/media/projetos/site-stalo/trabalhos.webp",
-      "/media/projetos/site-stalo/celular.webp",
-      "/media/projetos/site-stalo/produtos.webp",
-      "/media/projetos/site-stalo/convite.webp",
-    ],
   },
   {
     slug: "matriculas-crecei",
@@ -132,49 +91,6 @@ export const projetos: Projeto[] = [
       },
     ],
     galeria: [],
-  },
-  {
-    slug: "prontfolio",
-    titulo: "Prontfólio",
-    cliente: "Stalo Agência",
-    ano: "2026",
-    areas: ["Produto", "Site", "Identidade Visual"],
-    cor: "#c3e600",
-    capa: "/media/capas/prontfolio.webp",
-    loop: "/media/capas/prontfolio.mp4",
-    site: "https://prontfolio.staloagc.com.br",
-    secoes: [
-      {
-        titulo: "As artes existem. O portfólio, não.",
-        texto: [
-          "Todo designer e social media conhece a cena: alguém pede o portfólio e a resposta é “te mando amanhã”. As artes estão prontas. O que trava é escolher, organizar e escrever.",
-          "O Prontfólio resolve essa parte. A pessoa joga as artes numa pasta, responde seis perguntas e sai com um site e um PDF. São quatro modelos, com o design já dirigido. Criei o produto, a marca e o site.",
-        ],
-      },
-      {
-        titulo: "A abertura já é a explicação.",
-        texto: [
-          "A página começa bagunçada, com artes tortas e arquivos chamados “post_FINAL_agora_vai.png”. Conforme a pessoa rola, cada peça voa para o lugar e vira um portfólio. O produto fica claro sem precisar de texto.",
-          "O logo segue a mesma lógica: cada letra tem uma fonte, e juntas formam uma palavra só.",
-        ],
-      },
-      {
-        titulo: "O site inteiro é uma pasta.",
-        texto: [
-          "Cada seção é uma folha com aba, que empilha sobre a anterior. Fita adesiva, recorte e adesivo dão o clima de colagem, e a Pastinha, a personagem, acompanha a visita.",
-          "Dá pra testar ali mesmo: a pessoa responde três perguntas e vê a capa mudar. As artes dos exemplos são de marcas fictícias, desenhadas para o projeto.",
-        ],
-      },
-    ],
-    galeria: [
-      "/media/projetos/prontfolio/pronto.webp",
-      "/media/projetos/prontfolio/desculpas.webp",
-      "/media/projetos/prontfolio/perguntas.webp",
-      "/media/projetos/prontfolio/modelos.webp",
-      "/media/projetos/prontfolio/pdf.webp",
-      "/media/projetos/prontfolio/pasta.webp",
-      "/media/projetos/prontfolio/celular.webp",
-    ],
   },
   {
     slug: "lkc-con-anuncio",
@@ -233,48 +149,6 @@ export const projetos: Projeto[] = [
       },
     ],
     galeria: ["/media/projetos/hybrid-media/51-photo-1.webp", "/media/projetos/hybrid-media/61-photo-2.webp", "/media/projetos/hybrid-media/71-photo-3.webp"],
-  },
-  {
-    slug: "stalo-studio",
-    titulo: "Stalo Studio",
-    cliente: "Stalo Agência",
-    ano: "2026",
-    areas: ["Produto", "Site", "Motion"],
-    cor: "#d21cc0",
-    capa: "/media/capas/stalo-studio.webp",
-    loop: "/media/capas/stalo-studio.mp4",
-    site: "https://studio.staloagc.com.br",
-    secoes: [
-      {
-        titulo: "Da ideia ao vídeo pronto.",
-        texto: [
-          "O Stalo Studio é um estúdio de vídeo que funciona dentro do Claude Code ou do Codex. A pessoa conta a ideia em português, vê uma prévia, pede ajustes e recebe o vídeo com a própria marca.",
-          "Criei o produto e o site. O desafio era falar com dois públicos: quem nunca editou um vídeo e quem já trabalha com motion e quer dirigir cada curva.",
-        ],
-      },
-      {
-        titulo: "Mostrar direção em vez de explicar.",
-        texto: [
-          "“Direção” é uma palavra abstrata, então ela virou brinquedo. Em “Dirija você”, a pessoa escolhe ritmo, destaque e curva, e a cena muda na hora. Dá pra entender sem conhecer nenhum termo técnico.",
-          "Logo antes, a mesma ideia aparece escrita de dois jeitos: o pedido comum e o pedido dirigido. A diferença fica clara antes de qualquer argumento de venda.",
-        ],
-      },
-      {
-        titulo: "A palavra final é sua.",
-        texto: [
-          "Todo vídeo chega aberto num editor próprio, pra trocar texto, cortar, mexer no som e exportar de novo. A IA faz a primeira versão, e a pessoa decide o resto.",
-          "O visual é um palco escuro, em que a cor funciona como luz. A estrela de vidro conduz a página, e os filmes feitos no estúdio são o destaque.",
-        ],
-      },
-    ],
-    galeria: [
-      "/media/projetos/stalo-studio/editor.webp",
-      "/media/projetos/stalo-studio/formatos.webp",
-      "/media/projetos/stalo-studio/dirija-voce.webp",
-      "/media/projetos/stalo-studio/celular.webp",
-      "/media/projetos/stalo-studio/exemplos.webp",
-      "/media/projetos/stalo-studio/convite.webp",
-    ],
   },
   {
     slug: "asafe-quirino",
@@ -348,6 +222,170 @@ export const projetos: Projeto[] = [
     ],
   },
   {
+    slug: "acampa-lkc",
+    titulo: "Acampa 2033",
+    cliente: "LKC",
+    ano: "2023",
+    areas: ["Audiovisual", "Motion"],
+    cor: "#ff8a1f",
+    capa: "/media/capas/acampa-lkc.webp",
+    loop: "/media/capas/acampa-lkc.mp4",
+    video: {
+      src: "/media/projetos/acampa-lkc/highlights-720.mp4",
+      poster: "/media/projetos/acampa-lkc/poster.webp",
+      vertical: false,
+    },
+    secoes: [
+      {
+        titulo: "Experiências que ficam para sempre.",
+        texto: [
+          "O Acampa LKC 2033 é um evento voltado para jovens e adolescentes, marcado por grandes experiências com Deus.",
+          "A nossa atuação no projeto consistiu na edição completa dos vídeos de cobertura e peças de comunicação, criação de animações e elementos de motion design para reforçar a identidade do evento, montagem de vinhetas e transições dinâmicas, garantindo ritmo e engajamento e adequação de formatos para diferentes canais de divulgação (redes sociais e telões).",
+        ],
+      },
+      {
+        titulo: "Energia, emoção e unidade visual.",
+        texto: ["Um conjunto de materiais audiovisuais que ampliaram a presença do Acampa LKC 2033, transmitindo energia, emoção e unidade visual para os participantes."],
+      },
+    ],
+    galeria: [
+      "/media/projetos/acampa-lkc/img-01.webp",
+      "/media/projetos/acampa-lkc/img-02.webp",
+      "/media/projetos/acampa-lkc/img-03.webp",
+      "/media/projetos/acampa-lkc/img-04.webp",
+      "/media/projetos/acampa-lkc/img-05.webp",
+    ],
+  },
+
+  // Sites
+  {
+    slug: "prontfolio",
+    titulo: "Prontfólio",
+    cliente: "Stalo Agência",
+    ano: "2026",
+    areas: ["Produto", "Site", "Identidade Visual"],
+    cor: "#c3e600",
+    capa: "/media/capas/prontfolio.webp",
+    loop: "/media/capas/prontfolio.mp4",
+    site: "https://prontfolio.staloagc.com.br",
+    secoes: [
+      {
+        titulo: "As artes existem. O portfólio, não.",
+        texto: [
+          "Todo designer e social media conhece a cena: alguém pede o portfólio e a resposta é “te mando amanhã”. As artes estão prontas. O que trava é escolher, organizar e escrever.",
+          "O Prontfólio resolve essa parte. A pessoa joga as artes numa pasta, responde seis perguntas e sai com um site e um PDF. São quatro modelos, com o design já dirigido. Criei o produto, a marca e o site.",
+        ],
+      },
+      {
+        titulo: "A abertura já é a explicação.",
+        texto: [
+          "A página começa bagunçada, com artes tortas e arquivos chamados “post_FINAL_agora_vai.png”. Conforme a pessoa rola, cada peça voa para o lugar e vira um portfólio. O produto fica claro sem precisar de texto.",
+          "O logo segue a mesma lógica: cada letra tem uma fonte, e juntas formam uma palavra só.",
+        ],
+      },
+      {
+        titulo: "O site inteiro é uma pasta.",
+        texto: [
+          "Cada seção é uma folha com aba, que empilha sobre a anterior. Fita adesiva, recorte e adesivo dão o clima de colagem, e a Pastinha, a personagem, acompanha a visita.",
+          "Dá pra testar ali mesmo: a pessoa responde três perguntas e vê a capa mudar. As artes dos exemplos são de marcas fictícias, desenhadas para o projeto.",
+        ],
+      },
+    ],
+    galeria: [
+      "/media/projetos/prontfolio/pronto.webp",
+      "/media/projetos/prontfolio/desculpas.webp",
+      "/media/projetos/prontfolio/perguntas.webp",
+      "/media/projetos/prontfolio/modelos.webp",
+      "/media/projetos/prontfolio/pdf.webp",
+      "/media/projetos/prontfolio/pasta.webp",
+      "/media/projetos/prontfolio/celular.webp",
+    ],
+  },
+  {
+    slug: "stalo-studio",
+    titulo: "Stalo Studio",
+    cliente: "Stalo Agência",
+    ano: "2026",
+    areas: ["Produto", "Site", "Motion"],
+    cor: "#d21cc0",
+    capa: "/media/capas/stalo-studio.webp",
+    loop: "/media/capas/stalo-studio.mp4",
+    site: "https://studio.staloagc.com.br",
+    secoes: [
+      {
+        titulo: "Da ideia ao vídeo pronto.",
+        texto: [
+          "O Stalo Studio é um estúdio de vídeo que funciona dentro do Claude Code ou do Codex. A pessoa conta a ideia em português, vê uma prévia, pede ajustes e recebe o vídeo com a própria marca.",
+          "Criei o produto e o site. O desafio era falar com dois públicos: quem nunca editou um vídeo e quem já trabalha com motion e quer dirigir cada curva.",
+        ],
+      },
+      {
+        titulo: "Mostrar direção em vez de explicar.",
+        texto: [
+          "“Direção” é uma palavra abstrata, então ela virou brinquedo. Em “Dirija você”, a pessoa escolhe ritmo, destaque e curva, e a cena muda na hora. Dá pra entender sem conhecer nenhum termo técnico.",
+          "Logo antes, a mesma ideia aparece escrita de dois jeitos: o pedido comum e o pedido dirigido. A diferença fica clara antes de qualquer argumento de venda.",
+        ],
+      },
+      {
+        titulo: "A palavra final é sua.",
+        texto: [
+          "Todo vídeo chega aberto num editor próprio, pra trocar texto, cortar, mexer no som e exportar de novo. A IA faz a primeira versão, e a pessoa decide o resto.",
+          "O visual é um palco escuro, em que a cor funciona como luz. A estrela de vidro conduz a página, e os filmes feitos no estúdio são o destaque.",
+        ],
+      },
+    ],
+    galeria: [
+      "/media/projetos/stalo-studio/editor.webp",
+      "/media/projetos/stalo-studio/formatos.webp",
+      "/media/projetos/stalo-studio/dirija-voce.webp",
+      "/media/projetos/stalo-studio/celular.webp",
+      "/media/projetos/stalo-studio/exemplos.webp",
+      "/media/projetos/stalo-studio/convite.webp",
+    ],
+  },
+  {
+    slug: "site-stalo",
+    titulo: "Site da Stalo",
+    cliente: "Stalo Agência",
+    ano: "2026",
+    areas: ["Site", "Design", "Motion"],
+    cor: "#a13dff",
+    capa: "/media/capas/site-stalo.webp",
+    loop: "/media/capas/site-stalo.mp4",
+    site: "https://staloagc.com.br",
+    secoes: [
+      {
+        titulo: "A ideia nasce na sua frente.",
+        texto: [
+          "O site é a primeira conversa da Stalo com quem pensa em contratar a agência. Eu não queria só dizer que ela une design e tecnologia. Queria mostrar.",
+          "Por isso a abertura é uma mesa de trabalho. A estrela da marca virou vidro e gira no centro, com o painel de design de um lado e o código do outro.",
+        ],
+      },
+      {
+        titulo: "Primeiro o problema. Depois o serviço.",
+        texto: [
+          "Antes de listar o que a Stalo faz, o site fala do que incomoda quem chegou: a marca que não gera atenção, engajamento ou vendas. A resposta vem em letra gigante: é a estratégia.",
+          "Só então entram os serviços, os trabalhos e as marcas que já confiaram. Os botões falam como o cliente. Em vez de “solicitar orçamento”, “quero fazer minha marca crescer”.",
+        ],
+      },
+      {
+        titulo: "Um site que muda com o calendário.",
+        texto: [
+          "O fundo claro, em lilás e pêssego, deixa o degradê da marca para o que importa. No convite final, tudo escurece e a estrela volta grande.",
+          "No fim do ano, a estrela ganha gorro e cai neve na página. Passada a data, o site volta ao normal sozinho.",
+        ],
+      },
+    ],
+    galeria: [
+      "/media/projetos/site-stalo/estrategia.webp",
+      "/media/projetos/site-stalo/servicos.webp",
+      "/media/projetos/site-stalo/trabalhos.webp",
+      "/media/projetos/site-stalo/celular.webp",
+      "/media/projetos/site-stalo/produtos.webp",
+      "/media/projetos/site-stalo/convite.webp",
+    ],
+  },
+  {
     slug: "banco-de-direcoes",
     titulo: "Banco de Direções",
     cliente: "Projeto próprio",
@@ -390,41 +428,8 @@ export const projetos: Projeto[] = [
       "/media/projetos/banco-de-direcoes/celular.webp",
     ],
   },
-  {
-    slug: "acampa-lkc",
-    titulo: "Acampa 2033",
-    cliente: "LKC",
-    ano: "2023",
-    areas: ["Audiovisual", "Motion"],
-    cor: "#ff8a1f",
-    capa: "/media/capas/acampa-lkc.webp",
-    loop: "/media/capas/acampa-lkc.mp4",
-    video: {
-      src: "/media/projetos/acampa-lkc/highlights-720.mp4",
-      poster: "/media/projetos/acampa-lkc/poster.webp",
-      vertical: false,
-    },
-    secoes: [
-      {
-        titulo: "Experiências que ficam para sempre.",
-        texto: [
-          "O Acampa LKC 2033 é um evento voltado para jovens e adolescentes, marcado por grandes experiências com Deus.",
-          "A nossa atuação no projeto consistiu na edição completa dos vídeos de cobertura e peças de comunicação, criação de animações e elementos de motion design para reforçar a identidade do evento, montagem de vinhetas e transições dinâmicas, garantindo ritmo e engajamento e adequação de formatos para diferentes canais de divulgação (redes sociais e telões).",
-        ],
-      },
-      {
-        titulo: "Energia, emoção e unidade visual.",
-        texto: ["Um conjunto de materiais audiovisuais que ampliaram a presença do Acampa LKC 2033, transmitindo energia, emoção e unidade visual para os participantes."],
-      },
-    ],
-    galeria: [
-      "/media/projetos/acampa-lkc/img-01.webp",
-      "/media/projetos/acampa-lkc/img-02.webp",
-      "/media/projetos/acampa-lkc/img-03.webp",
-      "/media/projetos/acampa-lkc/img-04.webp",
-      "/media/projetos/acampa-lkc/img-05.webp",
-    ],
-  },
+
+  // Designs
   {
     slug: "stalo",
     titulo: "Stalo",

@@ -6,6 +6,15 @@ e [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [2.1.2] — 2026-12-23
+
+- Trabalhos em grupos: motions, sites e designs.
+- "O que criei" começa por Prontfólio e Stalo Studio.
+- Tela da Stalo no mesmo modelo das outras: logo grande no centro, texto curto e botão.
+- Capa, vídeo e imagens do Banco de Direções com a setinha.
+
+---
+
 ## [2.1.1] — 2026-12-23
 
 - Setinha como logo do Banco de Direções na tela de "O que criei".

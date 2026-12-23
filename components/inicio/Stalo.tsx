@@ -5,8 +5,6 @@ import { stalo } from "@/lib/contatos";
 import { criarEstrela } from "@/lib/estrela";
 import { macio, mistura, usePalco, vai } from "@/lib/palco";
 
-const vivo = "bg-[linear-gradient(95deg,#b25bff,#ff45ee_38%,#ff5b3a_72%,#ffb22e)] bg-clip-text text-transparent";
-const perola = "bg-[linear-gradient(100deg,#0a0712,#2c1752_45%,#6a2bc4)] bg-clip-text text-transparent";
 const cores = ["#AA00FF", "#FF00D6", "#FF3300", "#FFB800"];
 
 /** A tela da agência, com o KV do site dela: fundo lilás e pêssego, grade, estrela de vidro e os painéis de design e código. */
@@ -14,7 +12,7 @@ export function Stalo() {
   const tela = useRef<HTMLCanvasElement>(null);
   const estrela = useRef<ReturnType<typeof criarEstrela>>(undefined);
 
-  // A âncora não gruda: dela sai o quanto a tela já rolou, inclusive depois de coberta pela próxima.
+  // A âncora não gruda e fica onde esta tela começa: é a terceira de `Produtos`, duas alturas abaixo do topo. Dela sai o quanto a tela já rolou, inclusive depois de coberta pela próxima.
   const ancora = usePalco<HTMLSpanElement>((u, el, tempo) => {
     if (u > 1.02) return;
     const caixa = el.parentElement!.querySelector<HTMLElement>("[data-caixa]")!;
@@ -33,29 +31,16 @@ export function Stalo() {
 
   return (
     <>
-      <span ref={ancora} aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-[200svh]" />
-      <article className="sticky top-0 flex h-svh flex-col items-center overflow-clip rounded-t-[2.5rem] bg-[linear-gradient(100deg,#f6f3f1,#ebddf6_35%,#dcc0f5_60%,#f7d6cb_85%,#f6efea)] px-5 pt-[11.5svh] text-center font-[family-name:var(--fonte-stalo)] text-[#0a0712] lg:items-start lg:justify-center lg:px-[5vw] lg:pt-[2svh] lg:text-left">
+      <span ref={ancora} aria-hidden className="pointer-events-none absolute inset-x-0 top-[200svh] h-[200svh]" />
+      <article className="sticky top-0 flex h-svh flex-col items-center justify-center overflow-clip rounded-t-[2.5rem] bg-[linear-gradient(100deg,#f6f3f1,#ebddf6_35%,#dcc0f5_60%,#f7d6cb_85%,#f6efea)] px-5 pt-[5svh] text-center font-[family-name:var(--fonte-stalo)] text-[#0a0712] lg:pt-0">
         <div
           aria-hidden
-          className="absolute inset-0 bg-[linear-gradient(#0a07120f_1px,transparent_1px),linear-gradient(90deg,#0a07120f_1px,transparent_1px)] bg-[size:64px_64px] bg-center [mask-image:radial-gradient(75%_75%_at_62%_52%,#000_20%,transparent)]"
+          className="absolute inset-0 bg-[linear-gradient(#0a07120f_1px,transparent_1px),linear-gradient(90deg,#0a07120f_1px,transparent_1px)] bg-[size:64px_64px] bg-center [mask-image:radial-gradient(75%_75%_at_50%_52%,#000_20%,transparent)]"
         />
-        <p className="nota relative text-[#3a3448]">Fundada por mim</p>
-        <h2 className="relative mt-3 lg:mt-5">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/media/produtos/logo-stalo.svg" alt="Stalo" className="w-32 curto:w-24 lg:-ml-[0.55vw] lg:w-[max(9rem,11.5vw)]" />
-        </h2>
-        <p className="relative mt-4 text-[min(11.2vw,5.6svh)] leading-[1.02] font-medium tracking-[-0.055em] curto:mt-2 lg:mt-[3.4svh] lg:text-[min(6.1vw,11.4svh)]">
-          Grandes <span className={`${vivo} pr-[0.06em]`}>ideias</span>
-          <br />
-          <span className={`${perola} pr-[0.06em]`}>nascem em um</span>
-          <br />
-          <span className={`${vivo} pr-[0.06em] pb-[0.1em]`}>estalo.</span>
-        </p>
-
         {/* Mesa de trabalho: a estrela selecionada, com os painéis e os cursores em volta */}
         <div
           aria-hidden
-          className="relative mt-7 size-[min(56vw,27svh)] shrink-0 curto:mt-6 curto:size-[21svh] lg:absolute lg:top-[47%] lg:right-[15.5vw] lg:mt-0 lg:size-[min(27.5vw,52svh)] lg:-translate-y-1/2"
+          className="relative mb-16 size-[min(58vw,28svh)] shrink-0 curto:mb-12 curto:size-[24svh] lg:absolute lg:top-[15%] lg:left-[6vw] lg:mb-0 lg:size-[min(20vw,36svh)]"
         >
           <div className="absolute -inset-[45%] bg-[radial-gradient(closest-side,rgb(161_61_255/.42),rgb(255_69_238/.16)_50%,transparent)]" />
           <div data-caixa className="absolute inset-0 border border-[#d633f2]">
@@ -73,19 +58,33 @@ export function Stalo() {
             <span data-medida className="absolute top-full left-1/2 mt-3 -translate-x-1/2 rounded-md bg-[#d633f2] px-2 py-1 font-mono text-[11px] whitespace-nowrap text-white" />
             <Cursor nome="design" cor="#d633f2" className="top-full left-full" />
           </div>
-          <Cursor nome="código" cor="#7b2bff" className="top-[58%] -left-[14%] animate-[vaga_7s_ease-in-out_infinite] xl:hidden" />
+          <Cursor nome="código" cor="#7b2bff" className="top-[58%] -left-[14%] animate-[vaga_7s_ease-in-out_infinite] lg:hidden" />
         </div>
+        <p className="nota relative text-[#3a3448]">Fundada por mim</p>
+        <h2 className="relative mt-6 curto:mt-4">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/media/produtos/logo-stalo.svg" alt="Stalo" className="w-[min(62vw,24rem)] curto:w-[52vw] lg:w-[30vw]" />
+        </h2>
         <Camadas />
         <Codigo />
+        <div
+          aria-hidden
+          data-peca-solta="0.5"
+          data-giro="6"
+          className="absolute right-[7.5vw] bottom-[11%] hidden w-[min(16vw,27svh)] overflow-hidden rounded-2xl shadow-[0_30px_70px_-26px_rgb(43_10_90/.6)] lg:block"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/media/produtos/stalo-conheca.webp" alt="" loading="lazy" className="block w-full" />
+        </div>
 
-        <p className="relative mt-11 max-w-[24em] text-[1.05rem] leading-snug text-balance text-[#3a3448] curto:mt-11 curto:text-[0.95rem] lg:mt-[2.6svh] lg:text-[1.25rem]">
+        <p className="relative mt-7 max-w-[24em] text-lg leading-snug text-balance text-[#3a3448] curto:mt-4 curto:text-base lg:mt-9 lg:text-[1.1rem] xl:text-[1.35rem]">
           Minha agência de comunicação criativa: marca, conteúdo e tecnologia juntos, pra construir presença de verdade.
         </p>
         <a
           href={stalo}
           target="_blank"
           rel="noopener noreferrer"
-          className="relative mt-5 rounded-full bg-[#0a0712] px-7 py-3.5 text-lg font-medium text-white transition-colors hover:bg-[#6a2bc4] curto:mt-3 curto:py-2.5 curto:text-base lg:mt-[3.4svh]"
+          className="relative mt-7 rounded-full bg-[#0a0712] px-7 py-3.5 text-lg font-medium text-white transition-colors hover:bg-[#6a2bc4] curto:mt-4 curto:py-2.5 curto:text-base lg:mt-9"
         >
           Conhecer a Stalo →
         </a>
@@ -113,7 +112,7 @@ function Camadas() {
       aria-hidden
       data-peca-solta="0.35"
       data-giro="0"
-      className="absolute top-[15%] right-[2.6vw] hidden w-[max(12.5rem,15.5vw)] rounded-2xl border border-white bg-[#fdf9ff] p-4 text-left text-[13px] text-[#3a3448] shadow-[0_30px_70px_-26px_rgb(43_10_90/.45)] lg:block"
+      className="absolute top-[14%] right-[4vw] hidden w-[max(12.5rem,15.5vw)] rounded-2xl border border-white bg-[#fdf9ff] p-4 text-left text-[13px] text-[#3a3448] shadow-[0_30px_70px_-26px_rgb(43_10_90/.45)] lg:block"
     >
       <p className="mb-3 flex items-center justify-between font-semibold text-[#0a0712]">
         Camadas <span className="font-mono text-[10px] font-normal uppercase">Design</span>
@@ -161,7 +160,7 @@ function Codigo() {
       aria-hidden
       data-peca-solta="0.6"
       data-giro="0"
-      className="absolute right-[36vw] bottom-[16%] hidden w-[max(15.5rem,18vw)] rounded-2xl border border-white/10 bg-[#0d0a18] p-4 text-left text-[#cdc7da] shadow-[0_30px_70px_-26px_rgb(43_10_90/.6)] xl:block"
+      className="absolute bottom-[12%] left-[3.5vw] hidden w-[max(15.5rem,18vw)] rounded-2xl border border-white/10 bg-[#0d0a18] p-4 text-left text-[#cdc7da] shadow-[0_30px_70px_-26px_rgb(43_10_90/.6)] lg:block"
     >
       <p className="mb-3 flex items-center gap-1.5 text-[13px] font-semibold text-white">
         {["#ff3300", "#ffb800", "#aa00ff"].map((c) => (

@@ -36,7 +36,7 @@ const posteres: Peca[] = [
   { nome: "mao", pc: [82, 56, 13], cel: [78, 74, 32], giro: -6, fundo: 0.35 },
 ];
 
-/** A agência e os três produtos do Nathan, cada um numa tela com a cara da própria marca. Cada tela cobre a anterior. */
+/** Os três produtos do Nathan e a agência, cada um numa tela com a cara da própria marca. Cada tela cobre a anterior. */
 export function Produtos() {
   const ref = usePalco<HTMLElement>((u, el) => {
     const h = window.innerHeight;
@@ -58,22 +58,6 @@ export function Produtos() {
 
   return (
     <section ref={ref} id="produtos" aria-label="O que eu criei" className="relative bg-claro">
-      <Stalo />
-      <Tela
-        className="bg-[radial-gradient(60%_70%_at_50%_104%,#ff6a2b_0%,#d21cc0_28%,#5b16b8_52%,transparent_78%),linear-gradient(#07060f,#0d0720)] text-white"
-        logo="/media/produtos/logo-studio.webp"
-        larguraLogo="w-[min(76vw,46rem)] lg:w-[44vw]"
-        nome="Stalo Studio"
-        texto="Um estúdio de vídeo dentro do Claude Code ou do Codex. Você conta a ideia em português e recebe o vídeo pronto, com a sua marca."
-        url={studio}
-        botao="bg-white text-preto hover:bg-[#d21cc0] hover:text-white"
-      >
-        {motions.map((m) => (
-          <Solta key={m.nome} {...m} className="aspect-video overflow-hidden rounded-xl ring-1 ring-white/15">
-            <video src={`/media/produtos/studio-${m.nome}.mp4`} poster={`/media/produtos/studio-${m.nome}.webp`} muted loop playsInline preload="none" className="h-full w-full object-cover" />
-          </Solta>
-        ))}
-      </Tela>
       <Tela
         className="bg-[#d2f500] text-[#1b0724]"
         logo="/media/produtos/logo-prontfolio.svg"
@@ -90,6 +74,22 @@ export function Produtos() {
           </Solta>
         ))}
       </Tela>
+      <Tela
+        className="bg-[radial-gradient(60%_70%_at_50%_104%,#ff6a2b_0%,#d21cc0_28%,#5b16b8_52%,transparent_78%),linear-gradient(#07060f,#0d0720)] text-white"
+        logo="/media/produtos/logo-studio.webp"
+        larguraLogo="w-[min(76vw,46rem)] lg:w-[44vw]"
+        nome="Stalo Studio"
+        texto="Um estúdio de vídeo dentro do Claude Code ou do Codex. Você conta a ideia em português e recebe o vídeo pronto, com a sua marca."
+        url={studio}
+        botao="bg-white text-preto hover:bg-[#d21cc0] hover:text-white"
+      >
+        {motions.map((m) => (
+          <Solta key={m.nome} {...m} className="aspect-video overflow-hidden rounded-xl ring-1 ring-white/15">
+            <video src={`/media/produtos/studio-${m.nome}.mp4`} poster={`/media/produtos/studio-${m.nome}.webp`} muted loop playsInline preload="none" className="h-full w-full object-cover" />
+          </Solta>
+        ))}
+      </Tela>
+      <Stalo />
       <Tela
         className="bg-[#f0ece6] text-black"
         logo="/media/produtos/logo-banco.webp"

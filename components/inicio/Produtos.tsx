@@ -1,6 +1,7 @@
 "use client";
 
 import { Stalo } from "@/components/inicio/Stalo";
+import { Simbolo } from "@/components/Simbolo";
 import { banco, prontfolio, studio } from "@/lib/contatos";
 import { usePalco, vai } from "@/lib/palco";
 
@@ -92,7 +93,8 @@ export function Produtos() {
       <Tela
         className="bg-[#f0ece6] text-black"
         logo="/media/produtos/logo-banco.webp"
-        larguraLogo="w-[min(80vw,46rem)] lg:w-[44vw]"
+        simbolo
+        larguraLogo="w-[min(86vw,50rem)] lg:w-[49vw]"
         nome="Banco de Direções"
         texto="Prompts prontos pra copiar, com a explicação de por que funcionam. Tudo de graça."
         url={banco}
@@ -123,15 +125,16 @@ function Solta({ pc, cel, giro, fundo, className, children }: Peca & { className
   );
 }
 
-function Tela(t: { className: string; logo: string; larguraLogo: string; nome: string; texto: string; url: string; botao: string; children: React.ReactNode }) {
+function Tela(t: { className: string; logo: string; simbolo?: boolean; larguraLogo: string; nome: string; texto: string; url: string; botao: string; children: React.ReactNode }) {
   return (
     <article className={`sticky top-0 grid h-svh place-items-center overflow-clip rounded-t-[2.5rem] ${t.className}`}>
       {t.children}
       <div className="relative flex flex-col items-center px-5 text-center">
         <p className="nota">Criado por mim</p>
-        <h2 className="mt-6 curto:mt-4">
+        <h2 className={`mt-6 flex items-start gap-[2%] curto:mt-4 ${t.larguraLogo}`}>
+          {t.simbolo && <Simbolo nome={t.nome} className="w-[11.5%] -translate-y-[11%]" />}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={t.logo} alt={t.nome} className={t.larguraLogo} />
+          <img src={t.logo} alt={t.nome} className="min-w-0 flex-1" />
         </h2>
         <p className="mt-7 max-w-[27em] text-lg leading-snug text-balance curto:mt-4 curto:text-base lg:mt-9 lg:text-[1.35rem]">{t.texto}</p>
         <a

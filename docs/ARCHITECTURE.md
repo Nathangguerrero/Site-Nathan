@@ -44,7 +44,6 @@ fica presa (`sticky`) e escreve direto no `style`, sem re-render. A ordem:
 - **Voltar para a home:** cada trabalho tem um marcador `#t-<slug>`; a `Cortina` grava o mais próximo antes de sair.
 - **Logo no canto:** `.logo-viva` recorta o fundo invertido (`backdrop-filter` + máscara) e fica preta no claro e branca no escuro. Precisa ficar fora do `header`, que tem `view-transition-name`.
 - **Desfoque na base:** `Base` é uma faixa fixa no pé da tela (e do popup) que desce para fora no fim da rolagem. O que fica preso embaixo usa `--pe` para não entrar nela.
-- **Desfoque no topo:** `Topo` é uma faixa mais baixa e mais fraca atrás do menu. Na home só entra depois da abertura; o popup não tem.
 - **Troca de página:** `Cortina` usa View Transitions; a página nova desce em três colunas arredondadas.
 
 ## Quando algo não está disponível

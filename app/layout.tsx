@@ -6,7 +6,6 @@ import { Cortina } from "@/components/Cortina";
 import { Navegacao } from "@/components/Navegacao";
 import { Rolagem } from "@/components/Rolagem";
 import "./globals.css";
-import { Topo } from "@/components/Topo";
 
 const texto = Inter_Tight({ subsets: ["latin"], variable: "--fonte-texto" });
 const mono = Geist_Mono({ subsets: ["latin"], variable: "--fonte-mono" });
@@ -52,7 +51,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <main id="conteudo" className="relative z-10">
           {children}
         </main>
-        <Topo />
         <Base />
         <Cookies />
         <Cortina />

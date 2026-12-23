@@ -6,6 +6,13 @@ e [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [2.1.1] — 2026-12-23
+
+- Setinha como logo do Banco de Direções na tela de "O que criei".
+- Sai o desfoque atrás do menu.
+
+---
+
 ## [2.1.0] — 2026-12-23
 
 - Tela do Banco de Direções em "O que criei", com link também em Sobre mim e em Serviços.

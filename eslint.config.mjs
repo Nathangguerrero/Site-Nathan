@@ -1,65 +1,21 @@
-// ESLint flat config (ESLint 9+).
-// Opcional — para uso futuro. Rode com: npm run lint
-//
-// Cobre o JS-fonte do site (assets/js) e o Worker. Os arquivos .min são ignorados.
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
 
-export default [
-  {
-    ignores: [
-      'assets/**/*.min.js',
-      'dist/**',
-      'node_modules/**',
-      '**/._*', // metadados do macOS em volumes externos
-    ],
-  },
-  {
-    files: ['assets/js/**/*.js'],
-    languageOptions: {
-      ecmaVersion: 2022,
-      sourceType: 'script', // IIFEs no escopo global, não módulos
-      globals: {
-        // Browser
-        window: 'readonly',
-        document: 'readonly',
-        navigator: 'readonly',
-        performance: 'readonly',
-        requestAnimationFrame: 'readonly',
-        setTimeout: 'readonly',
-        setInterval: 'readonly',
-        clearInterval: 'readonly',
-        IntersectionObserver: 'readonly',
-        Image: 'readonly',
-        fetch: 'readonly',
-        getComputedStyle: 'readonly',
-        // Libs externas carregadas via <script>
-        Lenis: 'readonly',
-        gtag: 'readonly',
-      },
-    },
-    rules: {
-      'no-unused-vars': 'warn',
-      'no-undef': 'error',
-      'prefer-const': 'warn',
-      'no-var': 'off', // alguns blocos legados usam var intencionalmente
-      eqeqeq: ['warn', 'smart'],
-      'no-console': 'off',
-    },
-  },
-  {
-    files: ['worker/**/*.js'],
-    languageOptions: {
-      ecmaVersion: 2022,
-      sourceType: 'module',
-      globals: {
-        fetch: 'readonly',
-        Response: 'readonly',
-        Request: 'readonly',
-      },
-    },
-    rules: {
-      'no-unused-vars': 'warn',
-      'prefer-const': 'warn',
-      eqeqeq: ['error', 'always'],
-    },
-  },
-];
+const eslintConfig = defineConfig([
+  ...nextVitals,
+  ...nextTs,
+  // Override default ignores of eslint-config-next.
+  globalIgnores([
+    // Default ignores of eslint-config-next:
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+    // Arquivos AppleDouble criados pelo macOS em volumes exFAT (pendrive):
+    // não são código e quebram o parser do ESLint.
+    "**/._*",
+  ]),
+]);
+
+export default eslintConfig;

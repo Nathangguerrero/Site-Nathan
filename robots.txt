@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://nathangguerrero.com.br/sitemap.xml

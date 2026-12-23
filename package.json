@@ -1,24 +1,34 @@
 {
   "name": "portfolio-nathan",
-  "version": "1.2.1",
+  "version": "2.0.0",
   "description": "Portfólio de Nathan Guerrero — Estratégia, Direção Criativa & Audiovisual",
   "author": "Nathan Guerrero <nathangguerrero@gmail.com>",
   "license": "UNLICENSED",
   "private": true,
   "homepage": "https://nathangguerrero.com.br",
   "scripts": {
-    "dev": "node devserver.mjs",
-    "start": "npx serve . -l 3000",
-    "minify:css": "cleancss -o assets/css/style.min.css assets/css/style.css",
-    "minify:js": "terser assets/js/main.js --compress --mangle --output assets/js/main.min.js",
-    "minify": "npm run minify:css && npm run minify:js",
-    "deploy:worker": "cd worker && npx wrangler deploy",
-    "lint": "eslint assets/js worker"
+    "dev": "next dev -p 3456",
+    "build": "next build",
+    "start": "next start -p 3456",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "deploy:worker": "cd worker && npx wrangler deploy"
+  },
+  "dependencies": {
+    "lenis": "^1.3.32",
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "clean-css-cli": "^5.6.3",
-    "eslint": "^9.0.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
     "playwright": "^1.60.0",
-    "terser": "^5.48.0"
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }

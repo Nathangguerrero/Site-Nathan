@@ -6,6 +6,23 @@ e [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [2.0.0] — 2026-12-23
+
+### Site refeito do zero
+- Migração de HTML/CSS/JS estáticos para **Next.js 16 + Tailwind CSS 4 + TypeScript**.
+- Nova linguagem visual (retrato em preto e branco, brilho laranja, Inter Tight + Geist Mono) e novos textos na home.
+- Home em cenas guiadas pelo scroll: cúpula, foto que cresce, tela que racha, showreel em tela cheia, espiral 3D de trabalhos, painel de serviços e anel 3D de marcas.
+- Assinatura em laranja sobre o nome e logos da Stalo, Stalo Studio e Prontfólio na abertura e textos alinhados ao posicionamento atual (IA com direção, fundador da Stalo).
+- Telas do Stalo Studio e do Prontfólio, com link para os sites.
+- Projetos abrem em popup na home, com endereço próprio para compartilhar.
+- Troca de página com a tela nova descendo em colunas.
+- Páginas de projeto em `/projetos/<slug>`; endereços antigos redirecionam.
+- Textos dos projetos apenas em português (as versões em inglês saíram).
+- Mídia reunida em `public/media`, documentos em `docs/`; o que o site novo não usa foi para `arquivo/`.
+- `lkc-con-chamada` e `asafe-quirino-aulas` foram unidas às páginas equivalentes.
+
+---
+
 ## [1.2.1] — 2026-06-19
 
 ### Refatoração & limpeza
@@ -96,4 +113,4 @@ Primeiro lançamento público em [nathangguerrero.com.br](https://nathangguerrer
 
 ---
 
-[1.0.0]: https://github.com/Nathangguerrero/nathanguerrero.github.io
+[1.0.0]: https://github.com/Nathangguerrero/Site-Nathan

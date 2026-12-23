@@ -1,9 +1,6 @@
 # Dependencies
 node_modules/
 
-# Build output (Vite — não usado no deploy do GitHub Pages)
-dist/
-
 # OS / editor
 .DS_Store
 ._*
@@ -18,5 +15,12 @@ dist/
 
 # Mídia bruta de alta resolução (não vai a produção)
 *.mov
-assets/images/projects/hybrid-media/hybrid-media.mp4
-assets/images/projects/**/_originals/
+**/_originals/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.env*

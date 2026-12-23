@@ -124,6 +124,17 @@
   animation: foca 1.1s var(--ease-saida) backwards;
 }
 
+/* Troca de título na espiral: nunca chega a sumir, para não piscar enquanto a tela rola. */
+@keyframes troca {
+  from {
+    opacity: 0.55;
+    filter: blur(5px);
+  }
+}
+@utility troca {
+  animation: troca 0.5s var(--ease-saida) backwards;
+}
+
 /* Luz da cor do projeto atrás da espiral. */
 @property --cor {
   syntax: "<color>";

@@ -6,6 +6,12 @@ e [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [2.1.3] — 2026-12-23
+
+- Trabalhos para de piscar na rolagem: o título não some mais na troca, os vídeos só tocam com a peça de frente e a logo não inverte de cor quando uma peça passa atrás.
+
+---
+
 ## [2.1.2] — 2026-12-23
 
 - Trabalhos em grupos: motions, sites e designs.

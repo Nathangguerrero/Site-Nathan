@@ -394,7 +394,7 @@ export const projetos: Projeto[] = [
     cor: "#ff4d00",
     capa: "/media/capas/banco-de-direcoes.webp",
     loop: "/media/capas/banco-de-direcoes.mp4",
-    site: "https://banco-de-direcoes.vercel.app",
+    site: "https://prompts.nathangguerrero.com.br",
     secoes: [
       {
         titulo: "IA sem direção é ruído.",

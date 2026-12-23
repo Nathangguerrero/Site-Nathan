@@ -1,7 +1,7 @@
 export const stalo = "https://staloagc.com.br";
 export const studio = "https://studio.staloagc.com.br";
 export const prontfolio = "https://prontfolio.staloagc.com.br";
-export const banco = "https://banco-de-direcoes.vercel.app";
+export const banco = "https://prompts.nathangguerrero.com.br";
 export const whatsapp = "https://wa.me/message/BRF6FEVIYATUA1";
 export const redes = [
   { nome: "Instagram", url: "https://www.instagram.com/nathangguerrero/" },
